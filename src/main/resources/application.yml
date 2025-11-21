@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: mcp-sample
+  ai:
+    mcp:
+      server:
+        stdio: true
+  main:
+    banner-mode: off
+logging:
+  pattern:
+    console:
